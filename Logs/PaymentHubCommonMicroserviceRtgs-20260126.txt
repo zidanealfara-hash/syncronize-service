@@ -1,0 +1,1 @@
+[2026-01-26 10:02:47 INF] Starting PaymentHub.Common.Microservice.Syncronize version 1.0.0.0
